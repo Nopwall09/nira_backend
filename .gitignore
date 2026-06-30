@@ -1,0 +1,91 @@
+#################################################
+# Laravel Core
+#################################################
+
+/vendor/
+/node_modules/
+/public/build/
+/public/hot/
+/storage/framework/cache/*
+/storage/framework/sessions/*
+/storage/framework/views/*
+/storage/logs/*
+/bootstrap/cache/*
+
+.env
+.env.backup
+.env.production
+.env.testing
+
+# Laravel keys / secrets
+/storage/*.key
+*.key
+
+#################################################
+# Firebase / Service Accounts (PENTING)
+#################################################
+
+storage/*.json
+*.json
+
+# Firebase Admin SDK
+**/firebase-credentials.json
+**/*firebase-adminsdk*.json
+
+#################################################
+# MCP / API Keys / Config Secret
+#################################################
+
+mcp.json
+**/mcp.json
+
+#################################################
+# Logs / Debug files
+#################################################
+
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+#################################################
+# IDE / Editor
+#################################################
+
+.idea/
+.vscode/
+.phpactor.json
+.phpunit.result.cache
+.phpunit.cache
+/.fleet/
+/.zed/
+/.nova/
+
+#################################################
+# OS Files
+#################################################
+
+.DS_Store
+Thumbs.db
+
+#################################################
+# Testing / Coverage
+#################################################
+
+/coverage/
+/.phpunit.result.cache
+
+#################################################
+# Homestead / Docker / Dev env
+#################################################
+
+Homestead.json
+Homestead.yaml
+docker-compose.override.yml
+
+#################################################
+# Misc
+#################################################
+
+*.sql
+*.sqlite
+*.sqlite3
